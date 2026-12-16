@@ -1,0 +1,26 @@
+{
+  "name": "document-authoring-sdk-example",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "author": "Nutrient (https://nutrient.io)",
+  "homepage": "https://www.nutrient.io/sdk/document-authoring",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "oxlint --deny-warnings --report-unused-disable-directives"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@nutrient-sdk/document-authoring": "2.3.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.66",
+    "@types/react-dom": "^18.2.22",
+    "@vitejs/plugin-react": "^6.0.0",
+    "oxlint": "^1.96.0",
+    "typescript": "^5.2.2",
+    "vite": "^8.0.0"
+  }
+}
